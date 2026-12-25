@@ -1,19 +1,19 @@
-# Hi, I'm Amirali Abbaspour 👋
+# سلام، من امیرعلی عباسپور هستم 👋
 
-Materials and Metallurgy Engineering student at Iran University of Science and Technology (IUST), interested in website design, digital marketing, and programming.
+دانشجوی مهندسی مواد و متالورژی در دانشگاه علم و صنعت ایران؛ علاقه‌مند به طراحی سایت، دیجیتال مارکتینگ و برنامه‌نویسی.
 
-## What I do
-- WordPress website and landing-page design (Persian, RTL, mobile-first)
-- Digital marketing, social media content, and SEO fundamentals
-- Python programming and front-end web basics
-- AutoCAD drafting and SolidWorks modeling
+## چه کاری انجام می‌دم؟
+- طراحی سایت و صفحه فرود با وردپرس (فارسی، راست‌چین و موبایل‌محور)
+- دیجیتال مارکتینگ، تولید محتوای شبکه‌های اجتماعی و اصول سئو
+- برنامه‌نویسی پایتون و مبانی توسعه فرانت‌اند
+- نقشه‌کشی با اتوکد و مدل‌سازی با سالیدورکس
 
-## Recent work
-- Designed and built the complete website for Pad Traffic (padtraffic.ir), a traffic-safety and line-marking business, with WordPress/Elementor: Persian RTL mobile-first layout, Vazirmatn typography, service and project presentation, real project photos, direct-call buttons, and basic SEO structure.
+## نمونه‌کار اخیر
+- طراحی و ساخت کامل سایت «رنگ پاد ترافیک» (padtraffic.ir)، کسب‌وکار تخصصی خط‌کشی و تجهیزات ایمنی ترافیک، با وردپرس و المنتور: چیدمان فارسی راست‌چین و موبایل‌محور، فونت وزیرمتن، معرفی خدمات و پروژه‌ها، عکس‌های واقعی پروژه، دکمه تماس مستقیم و ساختار پایه سئو.
 
-## Skills
-WordPress · Digital Marketing · Social Media Marketing · SEO · Content Creation · Copywriting · Python · Front-End Development · AutoCAD · SolidWorks
+## مهارت‌ها
+وردپرس · دیجیتال مارکتینگ · بازاریابی شبکه‌های اجتماعی · سئو · تولید محتوا · کپی‌رایتینگ · پایتون · توسعه فرانت‌اند · اتوکد · سالیدورکس
 
-## Contact
-- Email: amirali.102985@gmail.com
-- Telegram: [@Linuxy_sh](https://t.me/Linuxy_sh)
+## تماس
+- ایمیل: amirali.102985@gmail.com
+- تلگرام: [@Linuxy_sh](https://t.me/Linuxy_sh)
